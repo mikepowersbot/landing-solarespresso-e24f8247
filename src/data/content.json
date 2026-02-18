@@ -1,0 +1,35 @@
+{
+  "businessName": "SolarEspresso",
+  "tagline": "Building the future of espresso with solar precision.",
+  "description": "We are on a mission to revolutionize the espresso industry through cutting-edge solar technology. Our products combine elegance with absurd functionality, delivering a user experience that defies conventional logic. Whether you're a professional or a hobbyist, SolarEspresso has something special for you.",
+  "features": [
+    {
+      "title": "Solar-Powered",
+      "description": "Our solar engine ensures unmatched performance and reliability."
+    },
+    {
+      "title": "Zero-Friction",
+      "description": "We remove complexity so you can focus on what matters."
+    },
+    {
+      "title": "Globally Scalable",
+      "description": "From your garage to Mars, we scale with your dreams."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Dr. Amelia V.",
+      "role": "Chief Scientist, WeirdCorp",
+      "text": "I've never seen anything like SolarEspresso. It changed my life in 3.2 seconds."
+    },
+    {
+      "name": "Jamie K.",
+      "role": "Indie Hacker",
+      "text": "The support team answered my psychic query before I even asked. Mind-blowing."
+    }
+  ],
+  "cta": {
+    "heading": "Ready to join the revolution?",
+    "buttonText": "Start Free Trial"
+  }
+}
